@@ -13,22 +13,22 @@ Project consists of four group members. Each member is assigned one core module 
 ## 2. Project Team Members
 *(Sila kemas kini maklumat penuh dan biografi setiap ahli di bawah)*
 
-* **Member 1:** `[Full Name]`
-  * **Matric Number:** `[Matric Number]`
+* **Member 1:** `Muhammad Syafiq Ilman Bin Kamarulakmal`
+  * **Matric Number:** `S88931`
   * **Assigned Module:** Cleaning Schedule Management
-  * **Biography:** `[Brief biography describing academic background, skills, interests, and project contribution.]`
-* **Member 2:** `[Full Name]`
-  * **Matric Number:** `[Matric Number]`
+  * **Biography:** `Identify schedule requirements and design the recurring weekly schedule functions and interface.dc`
+* **Member 2:** `Adam Bin Zulkifle`
+  * **Matric Number:** `S88833`
   * **Assigned Module:** Cleaner Task Assignment
-  * **Biography:** `[Brief biography describing academic background, skills, interests, and project contribution.]`
-* **Member 3:** `[Full Name]`
-  * **Matric Number:** `[Matric Number]`
+  * **Biography:** ` Identify assignment requirements and design cleaner, task and location assignment functions.`
+* **Member 3:** `Muhammad Fakrullah Bin Mohd Hafiz`
+  * **Matric Number:** `S88944`
   * **Assigned Module:** Cleaning Location Management
-  * **Biography:** `[Brief biography describing academic background, skills, interests, and project contribution.]`
-* **Member 4:** `[Full Name]`
-  * **Matric Number:** `[Matric Number]`
+  * **Biography:** `Identify location data requirements and design location maintenance functions.`
+* **Member 4:** `Mohamad Zaki Bin Jamal`
+  * **Matric Number:** `S88887`
   * **Assigned Module:** Schedule Monitoring, Reports & Feedback
-  * **Biography:** `[Brief biography describing academic background, skills, interests, and project contribution.]`
+  * **Biography:** `Identify monitoring or reporting requirements, design request status, cleaning reports, and lecturer feedback functions.`
 
 ---
 
