@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-**Date:**
+**Date: 5/12/2026**
 
 **Attendance:**
 
