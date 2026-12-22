@@ -28,7 +28,7 @@ In order to avoid overlapping assignments and missed cleaning duties, this syste
 * [[Team-and-Planning]] – Group members, module allocations, repository workflow, and project timeline.
 * [[Stakeholders-and-Interviews]] – Stakeholder analysis, requirement gathering techniques, and interview questions.
 * [[System-Requirements]] – Complete list of Functional Requirements (FR) and Non-Functional Requirements (NFR).
-* [[System-Design]] – UML Use Case Diagrams and UI Wireframes *(Upcoming in Milestone 2)*.
+* [[System-Design]] – UML Use Case Diagrams and UI Wireframes.
 
 ## Collaboration Tools
 
