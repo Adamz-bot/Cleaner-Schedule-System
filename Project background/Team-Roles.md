@@ -11,8 +11,6 @@ Project consists of four group members. Each member is assigned one core module 
 ---
 
 ## 2. Project Team Members
-*(Sila kemas kini maklumat penuh dan biografi setiap ahli di bawah)*
-
 * **Member 1:** `Muhammad Syafiq Ilman Bin Kamarulakmal`
   * **Matric Number:** `S88931`
   * **Assigned Module:** Cleaning Schedule Management
