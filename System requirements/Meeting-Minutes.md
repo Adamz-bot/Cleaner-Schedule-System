@@ -2,7 +2,7 @@
 
 **Date: 5/12/2026**
 
-**Attendance:**
+**Attendance: Adam,Syafiq,Zaki and Fakrullah**
 
 ## Discussion
 - Reviewed the interview results with the Cleaner Supervisor about the current weekly cleaning schedule, which is still prepared manually.
