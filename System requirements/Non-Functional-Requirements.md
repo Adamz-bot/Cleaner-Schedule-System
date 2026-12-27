@@ -14,3 +14,4 @@ Non-functional requirements describe expected quality attributes and operating c
 | **NFR09** | **Privacy** | The system shall protect personal information and restrict access to cleaning requests, reports, and feedback records to authorized users. |
 | **NFR10** | **Learnability** | The system shall provide simple navigation and clear instructions so that users can learn its main functions with minimal training. |
 
+
