@@ -13,5 +13,3 @@ Non-functional requirements describe expected quality attributes and operating c
 | **NFR08** | **Data Integrity** | The system should validate required fields, store schedule and request report records consistently. |
 | **NFR09** | **Privacy** | The system shall protect personal information and restrict access to cleaning requests, reports, and feedback records to authorized users. |
 | **NFR10** | **Learnability** | The system shall provide simple navigation and clear instructions so that users can learn its main functions with minimal training. |
-
-
