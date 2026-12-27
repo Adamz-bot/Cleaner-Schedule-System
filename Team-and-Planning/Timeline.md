@@ -12,3 +12,4 @@
 | **Week 8** | Review system design and prepare Milestone 2. | Milestone 2 report |
 | **Subsequent weeks** | Refine project, update GitHub, review feedback, and complete final report. | Final report and appendices ||
 
+
